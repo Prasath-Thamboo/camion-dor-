@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Camion Doré — Smash burgers artisanaux, food truck en Île-de-France</title>
+<meta name="description" content="Le Camion Doré : smash burgers montés à la minute, un nouvel emplacement chaque jour en Île-de-France. Suivez le camion en direct, composez votre burger, commandez coupe-file.">
+<meta name="theme-color" content="#15120E">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://le-camion-dore.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Le Camion Doré">
+<meta property="og:title" content="Le Camion Doré — Le burger qui vient à vous">
+<meta property="og:description" content="Smash burgers montés à la minute, un emplacement par jour en Île-de-France. Suivez le camion, composez, sautez la file.">
+<meta property="og:url" content="https://le-camion-dore.netlify.app/">
+<meta property="og:image" content="https://le-camion-dore.netlify.app/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le Camion Doré : un burger qui se construit couche par couche, titre « Le burger qui vient à vous. » sur fond crème et moutarde.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<noscript><p class="noscript">Les fonctions interactives nécessitent JavaScript. Le contenu et les informations pratiques restent lisibles.</p></noscript>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-truck" viewBox="0 0 70 46">
+      <rect x="2" y="9" width="50" height="27" rx="6" fill="#F3B61F" stroke="#15120E" stroke-width="2.6"/>
+      <path d="M52 16h8l7 9v11H52Z" fill="#F3B61F" stroke="#15120E" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M55 19h5l4 6h-9Z" fill="#9CC9D6" stroke="#15120E" stroke-width="1.8" stroke-linejoin="round"/>
+      <rect x="9" y="15" width="30" height="11" rx="2" fill="#15120E"/>
+      <path d="M7 15h34l-3-5H10Z" fill="#E5502E" stroke="#15120E" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M14 10l-2 5M20 10v5M26 10v5M32 10l1 5" stroke="#F7F0E1" stroke-width="1.6"/>
+      <rect x="14" y="2" width="24" height="7" rx="2" fill="#15120E"/>
+      <circle cx="16" cy="37" r="6.5" fill="#15120E"/><circle cx="16" cy="37" r="2.5" fill="#F7F0E1"/>
+      <circle cx="56" cy="37" r="6.5" fill="#15120E"/><circle cx="56" cy="37" r="2.5" fill="#F7F0E1"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.5l3 7.2 7.6.6-5.8 5 1.8 7.5L12 17.8l-6.6 4 1.8-7.5-5.8-5 7.6-.6Z" fill="currentColor"/></symbol>
+    <symbol id="i-person" viewBox="0 0 20 34"><circle cx="10" cy="6" r="5.2" fill="currentColor"/><path d="M2 32V19c0-5 3.5-8 8-8s8 3 8 8v13Z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Le Camion Doré, retour en haut de page">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#F3B61F" stroke="#F7F0E1" stroke-width="2"/><use href="#i-truck" x="8" y="13" width="32" height="22"/></svg>
+      <b>Le Camion <span>Doré</span></b>
+    </a>
+    <ul class="nav" id="nav">
+      <li><a href="#ou">Où est le camion ?</a></li>
+      <li><a href="#live">En direct</a></li>
+      <li><a href="#builder">Composer</a></li>
+      <li><a href="#coupe-file">Coupe-file</a></li>
+      <li><a href="#privatiser">Privatiser</a></li>
+      <li><a href="#alertes">Alertes</a></li>
+    </ul>
+    <a class="btn" href="#coupe-file">Commander</a>
+    <button class="pausebtn" id="pauseBtn" type="button" aria-pressed="false"><span class="sr-only">Mettre en pause les animations</span><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9.5-5.5z"/></svg></button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" data-sec>
+    <div class="wrap">
+      <div class="hero-txt">
+        <p class="eyebrow">Food truck · Smash burgers · Île-de-France</p>
+        <p class="live-pill" id="heroPill" aria-live="polite"><i></i><span>…</span></p>
+        <h1 class="d slam" id="slam" data-split="t"><span class="ln">Le burger</span><span class="ln ln--b">qui vient</span><span class="ln">à vous<span class="dot">.</span></span></h1>
+        <p class="lead">Des smash burgers montés à la minute, du pain brioché au cheddar affiné. Le camion change de place chaque jour&nbsp;: suivez-le, composez, sautez la file.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#ou"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Où est le camion&nbsp;?</a>
+          <a class="btn btn--ghost" href="#coupe-file">Commander coupe-file</a>
+        </div>
+      </div>
+      <div class="canvas-box" data-focus>
+        <canvas id="burger" role="img" aria-label="Illustration animée : un burger se construit couche par couche, le steak grésille et le cheddar fond."></canvas>
+        <div class="sticker st1" data-wobble="-8" aria-hidden="true"><div><small>Burger du jour</small>Le Doré<br>Fumé</div></div>
+        <div class="sticker st2" data-wobble="4" aria-hidden="true">Smash · Brioche · Cheddar</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDES -->
+  <div class="bands" aria-hidden="true">
+    <div class="band band--a"><div class="tr" data-speed="70"><span>Smash burgers <svg><use href="#i-star"/></svg> Pain brioché du boulanger <svg><use href="#i-star"/></svg> Cheddar affiné 18 mois <svg><use href="#i-star"/></svg> Frites fraîches <svg><use href="#i-star"/></svg></span></div></div>
+    <div class="band band--b"><div class="tr" data-speed="-55"><span>Lun → Sam <svg><use href="#i-star"/></svg> 11 h 30 – 14 h 30 <svg><use href="#i-star"/></svg> Vendredi soir aux Docks <svg><use href="#i-star"/></svg> Où sera le camion demain&nbsp;? <svg><use href="#i-star"/></svg></span></div></div>
+  </div>
+
+  <!-- MANIFESTE -->
+  <section class="sec manif" id="manifeste" data-sec>
+    <div class="wrap" data-focus>
+      <p class="eyebrow">Le concept</p>
+      <p class="big" data-split="w">Pas de salle, pas de nappe. Un camion jaune, une plancha brûlante et des burgers montés <em>à la minute</em>. Chaque matin, on choisit une nouvelle place en Île-de-France&nbsp;— et on vous dit où, <em>en direct</em>.</p>
+      <ul class="facts">
+        <li class="fact rv"><b>6</b>emplacements par semaine, du lundi au samedi</li>
+        <li class="fact rv"><b>4 min</b>entre la commande et le premier croc, en moyenne visée</li>
+        <li class="fact rv"><b>0</b>surgelé&nbsp;: steaks hachés le matin, frites coupées sur place</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- OÙ EST LE CAMION -->
+  <section class="sec ou" id="ou" data-sec aria-labelledby="ou-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">01 — Le camion en direct</p>
+          <h2 class="d h2" id="ou-t" data-split="c">Où est le camion&nbsp;?</h2>
+        </div>
+        <p class="lead">Un emplacement par jour, annoncé ici en premier. Touchez un jour du planning pour voir où nous serons.</p>
+      </div>
+      <div class="ou-focus" data-focus>
+        <div class="ou-grid">
+          <div class="card map">
+            <svg viewBox="0 0 640 470" id="map" role="img" aria-labelledby="map-t">
+              <title id="map-t">Carte stylisée de l'Île-de-France avec les emplacements du camion dans la semaine</title>
+              <defs>
+                <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#15120E" stroke-opacity=".06" stroke-width="1"/></pattern>
+              </defs>
+              <rect width="640" height="470" fill="#F7F0E1"/>
+              <rect width="640" height="470" fill="url(#grid)"/>
+              <path d="M70 150C60 90 150 40 250 46c80-16 180-6 250 24 90 30 120 120 100 200-10 80-40 150-130 170-90 22-190 15-270 0-90-15-140-70-144-140-4-60 22-100 14-150Z" fill="#EFE4CC" stroke="#15120E" stroke-width="3"/>
+              <g fill="#C9CB8E" opacity=".55"><ellipse cx="160" cy="176" rx="34" ry="22"/><ellipse cx="96" cy="360" rx="44" ry="30"/><ellipse cx="452" cy="420" rx="56" ry="26"/><ellipse cx="500" cy="150" rx="30" ry="18"/></g>
+              <g fill="none" stroke="#15120E" stroke-opacity=".22" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round">
+                <path d="M322 205L330 40"/><path d="M300 290L250 460"/><path d="M370 255L610 250"/><path d="M262 238L60 205"/><path d="M350 285L520 440"/>
+              </g>
+              <circle cx="322" cy="252" r="122" fill="none" stroke="#15120E" stroke-opacity=".25" stroke-width="2" stroke-dasharray="8 8"/>
+              <path d="M612 330c-52-10-92-30-142-30-40 0-70-15-100-30s-50-8-70-20-32-28-50-22c-22 8-20 42-45 42s-30-40-5-70c20-25-10-50-40-40s-40 40-70 30c-20-7-34-30-50-40" fill="none" stroke="#9CC9D6" stroke-width="11" stroke-linecap="round"/>
+              <path d="M600 220c-40 20-70 60-100 70s-60-5-90 0c-15 2-25-6-38-14" fill="none" stroke="#9CC9D6" stroke-width="8" stroke-linecap="round"/>
+              <ellipse cx="322" cy="250" rx="64" ry="47" fill="#F3B61F" fill-opacity=".45" stroke="#15120E" stroke-width="3"/>
+              <text x="322" y="258" text-anchor="middle" class="lbl" style="font-size:26px;opacity:.55">Paris</text>
+              <text x="300" y="86" class="lbl" style="font-size:17px">Val-d'Oise</text>
+              <text x="86" y="276" class="lbl" style="font-size:17px">Yvelines</text>
+              <text x="320" y="440" class="lbl" style="font-size:17px">Essonne</text>
+              <text x="505" y="352" class="lbl" style="font-size:17px">Seine-et-Marne</text>
+              <text x="196" y="292" class="lbl" style="font-size:15px">92</text><text x="398" y="186" class="lbl" style="font-size:15px">93</text><text x="408" y="352" class="lbl" style="font-size:15px">94</text>
+              <path id="trail" d="M0 0" fill="none" stroke="#E5502E" stroke-width="5" stroke-linecap="round"/>
+              <g id="pins"></g>
+              <g id="depot"><rect x="-9" y="-9" width="18" height="18" rx="4" fill="#15120E"/><text x="0" y="-16" text-anchor="middle" style="font:800 11px Manrope,sans-serif;fill:#15120E;letter-spacing:.08em">DÉPÔT</text></g>
+              <g id="truck"><use href="#i-truck" x="-35" y="-44" width="70" height="46"/></g>
+            </svg>
+          </div>
+          <div class="card spot" aria-live="polite">
+            <span class="tag" id="spTag">Aujourd'hui</span>
+            <h3 id="spName">…</h3>
+            <p id="spCity"></p>
+            <div class="hours" id="spHours"></div>
+            <p class="live-pill" id="spLive"><i></i><span></span></p>
+            <div class="tip"><b>Pour nous trouver</b><span id="spTip"></span></div>
+            <div class="trip"><svg aria-hidden="true"><use href="#i-truck"/></svg><span id="spTrip"></span></div>
+          </div>
+        </div>
+        <ul class="week" id="week" aria-label="Planning de la semaine"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EN DIRECT -->
+  <section class="sec live" id="live" data-sec aria-labelledby="live-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">02 — En direct du camion</p>
+          <h2 class="d h2" id="live-t" data-split="c">Ça grésille en ce moment.</h2>
+        </div>
+        <div><p class="lead" style="color:#E4D9C2">Savoir s'il y a la queue avant de traverser le quartier&nbsp;: tout se met à jour en continu.</p></div>
+      </div>
+      <div class="bento" data-focus>
+        <div class="tile t-served">
+          <h3>Burgers servis aujourd'hui</h3>
+          <div class="n-wrap"><span class="big-n" id="served">0</span><span class="plus1" id="plus1" aria-hidden="true">+1</span></div>
+          <p class="sub">depuis l'ouverture à 11 h 30</p>
+        </div>
+        <div class="tile t-queue">
+          <h3>File d'attente</h3>
+          <div class="queue" id="queue" aria-hidden="true"></div>
+          <div class="q-n" id="qN">7<small>pers.</small></div>
+          <p class="pl-n" id="qWait" style="margin-top:6px">≈ 8 min d'attente</p>
+        </div>
+        <div class="tile t-stock">
+          <h3>Burger du jour</h3>
+          <div class="stock-n">Doré Fumé</div>
+          <div class="stock-bar" aria-hidden="true"><i id="stockBar"></i></div>
+          <span class="hurry" id="hurry">Plus que 14&nbsp;!</span>
+        </div>
+        <div class="tile t-plancha">
+          <h3>Sur la plancha</h3>
+          <div class="plancha" id="plancha" aria-hidden="true"></div>
+          <p class="pl-n" id="plN">6 steaks en cuisson · plancha à 260 °C</p>
+        </div>
+        <div class="tile t-feed">
+          <h3>Dernières commandes</h3>
+          <ul class="feed" id="feed"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BURGER BUILDER -->
+  <section class="sec build" id="builder" data-sec aria-labelledby="b-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">03 — Burger builder</p>
+          <h2 class="d h2" id="b-t" data-split="c">Compose ton monstre.</h2>
+        </div>
+        <p class="lead">Empilez, on s'occupe du reste. Au-delà de six couches, le camion décline toute responsabilité.</p>
+      </div>
+      <div class="b-grid" data-focus>
+        <div class="b-stage" id="bStage">
+          <div class="b-price"><small>Prix</small><b id="bPrice">4,00 €</b></div>
+          <div class="b-height" aria-hidden="true"><div class="rule"><i id="bRule"></i></div><b id="bCm">2 cm</b></div>
+          <div class="monster" id="monster" aria-hidden="true">Monstre&nbsp;!</div>
+          <div class="plate"></div>
+          <div class="b-stack" id="bStack"></div>
+        </div>
+        <div class="b-panel">
+          <h3>Ajouter une couche</h3>
+          <ul class="ings" id="ings"></ul>
+          <div class="b-actions">
+            <button class="btn btn--ket" type="button" id="bClose">Fermer le burger</button>
+            <button class="btn btn--ghost" type="button" id="bReset">Recommencer</button>
+          </div>
+          <p class="b-msg" id="bMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUPE-FILE -->
+  <section class="sec coupe" id="coupe-file" data-sec aria-labelledby="c-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">04 — Précommande coupe-file</p>
+          <h2 class="d h2" id="c-t" data-split="c">On saute la file&nbsp;?</h2>
+        </div>
+        <p class="lead">Commandez, choisissez un créneau, présentez votre ticket&nbsp;: le burger est prêt quand votre numéro s'affiche.</p>
+      </div>
+      <div class="c-grid" data-focus>
+        <form class="card form-card" id="cForm" novalidate>
+          <fieldset><legend>Où ?</legend><div class="place" id="cPlace"></div></fieldset>
+          <fieldset><legend>Créneau de retrait</legend><div class="opts" id="cSlots"></div><p class="err" id="cSlotErr"></p></fieldset>
+          <fieldset><legend>Votre commande</legend><ul class="items" id="cItems"></ul><p class="err" id="cItemErr"></p></fieldset>
+          <div class="field"><label for="cName">Prénom</label><input id="cName" name="prenom" autocomplete="given-name" aria-describedby="cNameErr"><p class="err" id="cNameErr"></p></div>
+          <div class="c-total"><div><small style="font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px">Total · paiement au camion</small><br><b id="cTotal">0,00 €</b></div><button class="btn" type="submit" id="cGo">Obtenir mon ticket</button></div>
+          <p class="rgpd">Votre prénom sert seulement à vous appeler au camion ; il est effacé un mois après le retrait. <a href="confidentialite.html">Données et droits</a>. Rien n’est transmis.</p>
+        </form>
+        <div class="c-side">
+          <div class="called" aria-live="off"><span>Numéro appelé<br>au camion</span><b id="called">049</b></div>
+          <div class="printer" aria-hidden="true"></div>
+          <div class="ticket-clip" id="tClip">
+            <div class="ticket-empty" id="tEmpty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v6a2 2 0 0 0 0 4v6H4v-6a2 2 0 0 0 0-4Z"/><path d="M9 4v16" stroke-dasharray="2 3"/></svg>Votre ticket coupe-file s'imprimera ici.</div>
+            <div class="ticket" id="ticket" hidden aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVATISATION -->
+  <section class="sec priv" id="privatiser" data-sec aria-labelledby="p-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">05 — Privatisation</p>
+          <h2 class="d h2" id="p-t" data-split="c">Le camion, rien que pour vous.</h2>
+        </div>
+        <p class="lead">Mariage, séminaire, festival&nbsp;: une estimation immédiate, puis une réponse sous 48 h.</p>
+      </div>
+      <div class="p-grid" data-focus>
+        <form class="card wiz" id="pForm" novalidate>
+          <ol class="steps" id="pSteps">
+            <li class="on"><i>1</i><span>Événement</span></li><li><i>2</i><span>Invités</span></li><li><i>3</i><span>Formule</span></li><li><i>4</i><span>Contact</span></li>
+          </ol>
+          <div class="pane" data-step="1">
+            <h3>Quelle occasion&nbsp;?</h3>
+            <div class="ev" id="pEv"></div>
+          </div>
+          <div class="pane" data-step="2" hidden>
+            <h3>Combien de gourmands&nbsp;?</h3>
+            <div class="range-row"><label for="pGuests" style="font-weight:800">Nombre d'invités</label><output id="pGuestsOut" for="pGuests">80</output></div>
+            <input type="range" id="pGuests" min="30" max="300" step="10" value="80">
+            <div class="field"><label for="pDate">Date envisagée (facultatif)</label><input type="date" id="pDate"></div>
+          </div>
+          <div class="pane" data-step="3" hidden>
+            <h3>Quelle formule&nbsp;?</h3>
+            <div class="fr" id="pFr"></div>
+            <div class="opt-list" id="pOpt"></div>
+          </div>
+          <div class="pane" data-step="4" hidden>
+            <h3>On vous recontacte</h3>
+            <div class="field"><label for="pName">Nom</label><input id="pName" autocomplete="name"><p class="err" id="pNameErr"></p></div>
+            <div class="field"><label for="pMail">E-mail</label><input id="pMail" type="email" autocomplete="email"><p class="err" id="pMailErr"></p></div>
+            <p class="rgpd">Nom et e-mail servent uniquement à vous répondre sur cette demande. <a href="confidentialite.html">Données et droits</a>. Rien n’est transmis.</p>
+          </div>
+          <div class="pane" data-step="5" hidden><div class="sent"><b>Demande envoyée&nbsp;!</b>Réponse sous 48 h. (Aucune donnée n'est transmise.)</div></div>
+          <p class="err" id="pErr" aria-live="polite"></p>
+          <div class="wiz-nav"><button class="btn btn--ghost" type="button" id="pBack">Retour</button><button class="btn btn--ket" type="button" id="pNext">Suivant</button></div>
+        </form>
+        <div class="card g-card" aria-live="polite">
+          <h3>Budget estimé</h3>
+          <div class="gauge">
+            <svg viewBox="0 0 300 170" aria-hidden="true">
+              <path d="M30 150a120 120 0 0 1 240 0" fill="none" stroke="#3A342A" stroke-width="26" stroke-linecap="round"/>
+              <path id="gArc" d="M30 150a120 120 0 0 1 240 0" fill="none" stroke="#F3B61F" stroke-width="26" stroke-linecap="round"/>
+              <g id="gTicks" stroke="#15120E" stroke-width="3"></g>
+              <g id="gNeedle"><path d="M150 150L146 60 150 46 154 60Z" fill="#F7F0E1"/><circle cx="150" cy="150" r="12" fill="#E5502E" stroke="#F7F0E1" stroke-width="3"/></g>
+            </svg>
+            <div class="val"><b id="gVal">0 €</b><small id="gPer">TTC, estimation</small></div>
+          </div>
+          <dl class="recap" id="recap"></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALERTES -->
+  <section class="sec alert" id="alertes" data-sec aria-labelledby="a-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">06 — Alertes</p>
+          <h2 class="d h2" id="a-t" data-split="c">On vous prévient quand on arrive.</h2>
+        </div>
+      </div>
+      <div class="a-grid" data-focus>
+        <form class="card a-form" id="aForm" novalidate>
+          <p class="lead" style="margin:0 0 18px">Indiquez votre commune&nbsp;: dès que le camion se gare dans le rayon choisi, une notification tombe.</p>
+          <div class="field"><label for="aCity">Votre commune</label><input id="aCity" list="aCities" autocomplete="address-level2" aria-describedby="aErr"><datalist id="aCities"><option value="Vincennes"><option value="Montreuil"><option value="Puteaux"><option value="Saint-Ouen"><option value="Nogent-sur-Marne"><option value="Paris 12e"><option value="Gif-sur-Yvette"></datalist><p class="err" id="aErr"></p></div>
+          <fieldset style="margin:6px 0 0"><legend>Rayon</legend><div class="opts" id="aRad"></div></fieldset>
+          <label class="toggle"><input type="checkbox" id="aEarly" checked><span class="sw"></span>Me prévenir 30 min avant l'ouverture</label>
+          <div style="margin-top:22px"><button class="btn btn--ket" type="submit" id="aGo">Activer les alertes</button></div>
+          <p class="rgpd">Seule votre commune est utilisée, pour savoir quand le camion passe près de chez vous. Vous pouvez couper les alertes à tout moment. <a href="confidentialite.html">Données et droits</a>. Aucune notification n’est enregistrée.</p>
+        </form>
+        <div class="phone" aria-hidden="true">
+          <div class="ph-screen" id="phScreen">
+            <div class="ph-island"></div>
+            <div class="ph-date" id="phDate">jeudi 10 décembre</div>
+            <div class="ph-time" id="phTime">13:10</div>
+            <div class="notif" id="n1"><span class="ic"><svg><use href="#i-truck"/></svg></span><div><div class="hd"><span>Le Camion Doré</span><span>maintenant</span></div><p id="n1t"></p></div></div>
+            <div class="notif" id="n2"><span class="ic" style="background:var(--ket2)"><svg><use href="#i-truck"/></svg></span><div><div class="hd"><span>Le Camion Doré</span><span>maintenant</span></div><p id="n2t"></p></div></div>
+            <p class="ph-empty" id="phEmpty">Aucune notification</p>
+          </div>
+        </div>
+      </div>
+      <p class="sr" id="aLive" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="footer" data-sec>
+  <div class="wrap">
+    <p class="mega" aria-hidden="true">Le Camion Doré</p>
+    <div class="f-cols">
+      <div><h3>Nous trouver</h3><p>Un emplacement par jour en Île-de-France.<br><a href="#ou">Voir le planning</a></p></div>
+      <div><h3>Horaires</h3><p>Lundi → samedi<br>11 h 30 – 14 h 30<br>Vendredi soir&nbsp;: 18 h 30 – 22 h 30</p></div>
+      <div><h3>Contact</h3><p><a href="tel:+33199004217">01 99 00 42 17</a><br><a href="mentions-legales.html">Nous écrire</a></p></div>
+      <div><h3>Raccourcis</h3><ul><li><a href="#coupe-file">Commander coupe-file</a></li><li><a href="#privatiser">Privatiser le camion</a></li><li><a href="#alertes">Activer les alertes</a></li></ul></div>
+    </div>
+    <div class="foot-credit"><span>Le Camion Doré</span><span>Illustrations faites main en SVG et canvas · Conception : Cuisine&amp;Contenu</span></div>
+    <nav class="lg-legal" aria-label="Informations légales"><ul><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="confidentialite.html">Confidentialité &amp; cookies</a></li><li>Ce site ne dépose aucun cookie et ne contient aucun traceur.</li></ul></nav>
+  </div>
+</footer>
+</body>
+</html>
